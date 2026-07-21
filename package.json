@@ -1,0 +1,41 @@
+{
+  "name": "apr_vuetify",
+  "author": "Montserrat F.Martinez",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@nuxtjs/auth-next": "5.0.0-1667386184.dfbbb54",
+    "@nuxtjs/axios": "^5.13.6",
+    "@turf/turf": "^6.5.0",
+    "aos": "^2.3.4",
+    "core-js": "^3.25.3",
+    "html2pdf.js": "^0.9.3",
+    "js-yaml-loader": "^1.2.2",
+    "leafdoc": "^2.3.0",
+    "leaflet.markercluster": "^1.5.3",
+    "nuxt": "^2.15.8",
+    "nuxt-leaflet": "^0.0.25",
+    "shapefile": "^0.6.6",
+    "shpjs": "^4.0.4",
+    "tangram": "^0.21.1",
+    "vue": "^2.7.10",
+    "vue-server-renderer": "^2.7.10",
+    "vue-template-compiler": "^2.7.10",
+    "vue-toastification": "^1.7.14",
+    "vue-tour": "^2.0.0",
+    "vue2-leaflet-markercluster": "^3.1.0",
+    "vue3-tour": "^0.3.4",
+    "vuetify": "^2.6.10"
+  },
+  "devDependencies": {
+    "@nuxtjs/vuetify": "^1.12.3",
+    "leaflet": "^1.9.4",
+    "turf": "^3.0.14"
+  }
+}
